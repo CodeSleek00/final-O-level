@@ -43,7 +43,7 @@ while($row = $q->fetch_assoc()){
 <title>Python Practice Portal</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 *{
@@ -52,7 +52,7 @@ while($row = $q->fetch_assoc()){
     box-sizing:border-box;
 }
 body{
-    font-family:'Poppins',sans-serif;
+    font-family:'Manrope',sans-serif;
     background:#f8fafc;
     color:#1e293b;
 }
@@ -116,7 +116,7 @@ body{
     background:#e5e7eb;
 }
 .nav-btns button:last-child{
-    background:#2563eb;
+    background:#315f7d;
     color:white;
 }
 .nav-btns button:first-child:hover{

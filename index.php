@@ -33,7 +33,7 @@
     <link rel="icon" type="image/png" href="image/olevel.png">
 
     <!-- GOOGLE FONTS & ICONS -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- CSS -->
@@ -45,68 +45,45 @@
     <!-- Navbar would be included here -->
         <?php include 'navbar.html'; ?>
     
-    <div class="container">
-    <section class="olevel-hero">
-        <div class="olevel-hero-content">
-            <!-- First Block -->
-            <div class="olevel-block">
-                <h1 class="olevel-title">Prepare For O Level & CCC</h1>
-                <p class="olevel-desc">
-                    Comprehensive practice for O Level, CCC, CCC+, and more. Learn, practice, and succeed with interactive exercises and mock tests by Faiz Computer Institute.
-                </p>
-                <a href="olevel/all.php" class="olevel-cta">Start Learning Today</a>
-                
-                <div class="olevel-stats">
-                    <div class="olevel-stat-item">
-                        <span class="olevel-stat-number">10,000+</span>
-                        <span class="olevel-stat-label">Practice Questions</span>
-                    </div>
-                    <div class="olevel-stat-item">
-                        <span class="olevel-stat-number">95%</span>
-                        <span class="olevel-stat-label">Success Rate</span>
-                    </div>
-                    <div class="olevel-stat-item">
-                        <span class="olevel-stat-number">24/7</span>
-                        <span class="olevel-stat-label">Access</span>
-                    </div>
+    <main>
+    <section class="study-hero">
+        <div class="study-hero-inner">
+            <div class="study-hero-copy">
+                <p class="study-eyebrow"><span></span> O LEVEL + CCC · ONLINE MOCK TESTS</p>
+                <h1>Prepare for <span>O Level &amp; CCC.</span></h1>
+                <p class="study-intro">Comprehensive practice for O Level, CCC, CCC+, and more. Learn, practice, and succeed with interactive exercises and mock tests by Faiz Computer Institute.</p>
+                <div class="study-actions">
+                    <a class="study-primary" href="olevel/all.php">Start Learning Today <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    <a class="study-secondary" href="olevel/chapterwise.php">Browse chapter practice</a>
                 </div>
             </div>
-
-            <!-- Second Block (hidden on mobile) -->
-            <div class="olevel-block olevel-second">
-                <h1 class="olevel-title">Faiz Computer Institute</h1>
-                <p class="olevel-desc">
-                    Comprehensive practice for O Level, CCC, CCC+, and more. Learn, practice, and succeed with interactive exercises and mock tests by Faiz Computer Institute.
-                </p>
-                <a href="https://faizcomputerinstitute.com" class="olevel-cta">Visit Our Website</a>
-                
-                <div class="olevel-stats">
-                    <div class="olevel-stat-item">
-                        <span class="olevel-stat-number">50+</span>
-                        <span class="olevel-stat-label">Courses</span>
-                    </div>
-                    <div class="olevel-stat-item">
-                        <span class="olevel-stat-number">2000+</span>
-                        <span class="olevel-stat-label">Qualified Students</span>
-                    </div>
-                    <div class="olevel-stat-item">
-                        <span class="olevel-stat-number">20+</span>
-                        <span class="olevel-stat-label">Years of Experience</span>
-                    </div>
+            <div class="exam-preview" aria-label="Preview of a mock test question">
+                <div class="exam-preview-top">
+                    <div><span class="preview-kicker">PRACTICE SESSION</span><strong>IT Tools · M1-R5</strong></div>
+                    <span class="preview-clock"><i class="far fa-clock" aria-hidden="true"></i> 60 min</span>
                 </div>
+                <div class="exam-preview-content">
+                    <div class="preview-progress-label"><span>Question 01</span><span>of 50</span></div>
+                    <div class="preview-progress"><span></span></div>
+                    <h2>Which device is used to enter text into a computer?</h2>
+                    <button class="preview-option" type="button" aria-pressed="false"><span>A</span> Monitor</button>
+                    <button class="preview-option preview-option-selected" type="button" aria-pressed="true"><span>B</span> Keyboard <i class="fas fa-check" aria-hidden="true"></i></button>
+                    <button class="preview-option" type="button" aria-pressed="false"><span>C</span> Speaker</button>
+                    <button class="preview-option" type="button" aria-pressed="false"><span>D</span> Projector</button>
+                </div>
+                <div class="exam-preview-bottom"><span><i class="fas fa-circle" aria-hidden="true"></i> <span id="preview-status" aria-live="polite">Answer saved</span></span><span>01 / 50</span></div>
             </div>
         </div>
     </section>
-</div>
-    <section class="join-us-section">
-        <div class="join-us-content">
-            <h1>Join Faiz Computer Institute Today!</h1>
-            <p>Unlock a world of opportunities with expert courses, interactive learning, and a supportive community. At Faiz Computer Institute, we empower students to reach their full potential and achieve their career goals. Start your learning journey now!</p>
-            <a href="https://faizcomputerinstitute.com" target="_blank" class="join-btn">Join Now</a>
-        </div>
+
+    <section class="study-benefits" aria-label="What you can do here">
+        <div class="study-benefit"><span class="benefit-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span><span><strong>10,000+</strong><small>Practice questions</small></span></div>
+        <div class="study-benefit"><span class="benefit-icon"><i class="fas fa-award" aria-hidden="true"></i></span><span><strong>95%</strong><small>Success rate</small></span></div>
+        <div class="study-benefit"><span class="benefit-icon"><i class="far fa-clock" aria-hidden="true"></i></span><span><strong>24/7</strong><small>Practice access</small></span></div>
+        <div class="study-benefit"><span class="benefit-icon benefit-icon-gold"><i class="fas fa-users" aria-hidden="true"></i></span><span><strong>2,000+</strong><small>Qualified students</small></span></div>
     </section>
     
-    <section class="practice-section">
+    <section class="practice-section" id="practice">
         <div class="section-title">
             <h2>Practice Areas</h2>
             <p>Choose from our comprehensive practice modules to strengthen your knowledge and skills</p>
@@ -178,6 +155,16 @@
                     <a href="shortcut/calc.php">Start Practice</a>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="join-us-section">
+        <div class="join-us-content">
+            <div>
+                <h2>Join Faiz Computer Institute Today!</h2>
+                <p>Unlock a world of opportunities with expert courses, interactive learning, and a supportive community. At Faiz Computer Institute, we empower students to reach their full potential and achieve their career goals. Start your learning journey now!</p>
+            </div>
+            <a href="https://faizcomputerinstitute.com" target="_blank" rel="noopener" class="join-btn">Join Now</a>
         </div>
     </section>
     
@@ -334,6 +321,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <footer>
         <div class="footer-content">
@@ -387,6 +375,23 @@
     </footer>
 
     <script>
+        const previewOptions = document.querySelectorAll('.preview-option');
+        previewOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                previewOptions.forEach(item => {
+                    const selected = item === option;
+                    item.classList.toggle('preview-option-selected', selected);
+                    item.setAttribute('aria-pressed', String(selected));
+                    item.querySelector('.fa-check')?.remove();
+                });
+                const checkmark = document.createElement('i');
+                checkmark.className = 'fas fa-check';
+                checkmark.setAttribute('aria-hidden', 'true');
+                option.append(checkmark);
+                document.querySelector('#preview-status').textContent = 'Answer selected';
+            });
+        });
+
         // Animation for cards when they come into view
         const cards = document.querySelectorAll('.card, .service-card, .practice-card, .review-section-card');
         

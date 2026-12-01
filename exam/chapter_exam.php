@@ -76,12 +76,12 @@ $questions = $conn->query("
 <title><?= htmlspecialchars($chapter['chapter_name']); ?> | Practice</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 body{
     margin:0;
-    font-family:'Poppins',sans-serif;
+    font-family:'Manrope',sans-serif;
     background:#f4f6f9;
 }
 

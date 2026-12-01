@@ -63,9 +63,9 @@ $questions = $conn->query("SELECT * FROM practical_questions ORDER BY id DESC");
 <html>
 <head>
 <title>Edit Practical Questions</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet">
 <style>
-body{font-family:Poppins;background:#f4f6f9;padding:30px}
+body{font-family:Manrope;background:#f4f6f9;padding:30px}
 table{width:100%;border-collapse:collapse;background:#fff}
 th,td{padding:12px;border-bottom:1px solid #ddd}
 th{background:#0d6efd;color:#fff}

@@ -43,13 +43,13 @@ while($row = $q->fetch_assoc()){
 <title>CSS || O level Practice</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 /* 🔒 DESIGN UNCHANGED */
 *{margin:0;padding:0;box-sizing:border-box}
 body{
-    font-family:'Poppins',sans-serif;
+    font-family:'Manrope',sans-serif;
     background:#f8fafc;
     color:#1e293b;
 }

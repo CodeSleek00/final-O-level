@@ -48,12 +48,12 @@ if(!$data){
 
 <title>O Level Practical Question</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 <style>
 :root {
-    --primary-blue: #2563eb;
+    --primary-blue: #315f7d;
     --primary-blue-light: #dbeafe;
     --light-bg: #f4f6f9;
     --card-bg: #ffffff;
@@ -73,7 +73,7 @@ if(!$data){
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Manrope', sans-serif;
     background: var(--light-bg);
     color: var(--text-dark);
     line-height: 1.6;

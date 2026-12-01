@@ -48,11 +48,11 @@ if(!$data){
 
 <title>Answer</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
 body{
-    font-family:'Poppins',sans-serif;
+    font-family:'Manrope',sans-serif;
     background:#f8fafc;
     margin:0;
     padding:20px;
@@ -69,7 +69,7 @@ body{
 .back{
     display:inline-block;
     margin-bottom:15px;
-    color:#2563eb;
+    color:#315f7d;
     text-decoration:none;
     font-size:14px;
 }
@@ -105,7 +105,7 @@ body{
     font-size:16px;
     font-weight:600;
     margin-bottom:8px;
-    color:#2563eb;
+    color:#315f7d;
 }
 
 .answer{

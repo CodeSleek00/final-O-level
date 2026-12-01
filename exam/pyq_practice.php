@@ -193,7 +193,7 @@ body {
 }
 
 .page-btn:hover {
-    background: #2563eb;
+    background: #315f7d;
 }
 
 .page-btn.disabled {

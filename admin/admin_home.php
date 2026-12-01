@@ -36,8 +36,8 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
                 box-sizing: border-box;
             }
             body {
-                font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-                background: #f8f9fa;
+                font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+                background: #f5f7f6;
                 min-height: 100vh;
                 display: flex;
                 align-items: center;
@@ -52,8 +52,9 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
                 background: #ffffff;
                 padding: 48px 40px;
                 border-radius: 8px;
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-                border: 1px solid #e5e7eb;
+                box-shadow: 0 24px 70px rgba(23, 55, 92, 0.12);
+                border: 1px solid #dce7f2;
+                animation: login-arrive 500ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
             }
             .login-header {
                 text-align: center;
@@ -93,13 +94,13 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
             }
             .form-group input:focus {
                 outline: none;
-                border-color: #2563eb;
+                border-color: #315f7d;
                 box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
             }
             .btn-login {
                 width: 100%;
                 padding: 12px 16px;
-                background: #2563eb;
+                background: #315f7d;
                 color: #ffffff;
                 border: none;
                 border-radius: 6px;
@@ -110,7 +111,7 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
                 font-family: inherit;
             }
             .btn-login:hover {
-                background: #1d4ed8;
+                background: #1d415a;
             }
             .btn-login:active {
                 transform: scale(0.98);
@@ -123,6 +124,13 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
                 border-radius: 6px;
                 font-size: 14px;
                 margin-bottom: 20px;
+            }
+            @keyframes login-arrive {
+                from { opacity: 0; transform: translateY(12px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
             }
         </style>
     </head>

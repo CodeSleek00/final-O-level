@@ -43,7 +43,7 @@ $questions = $conn->query("SELECT * FROM practical_questions WHERE subject='{$su
 
 <title><?= htmlspecialchars($subject) ?> - Questions</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 * {
@@ -53,7 +53,7 @@ $questions = $conn->query("SELECT * FROM practical_questions WHERE subject='{$su
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Manrope', sans-serif;
     background: #fafafa;
     color: #333;
     line-height: 1.6;
@@ -85,7 +85,7 @@ body {
 }
 
 .back-btn:hover {
-    color: #2563eb;
+    color: #315f7d;
 }
 
 .subject-title {
@@ -107,7 +107,7 @@ body {
 .chapter-header {
     font-size: 17px;
     font-weight: 500;
-    color: #2563eb;
+    color: #315f7d;
     margin-bottom: 16px;
     padding-bottom: 8px;
     border-bottom: 2px solid #e8f0fe;
@@ -141,7 +141,7 @@ body {
 }
 
 .question-card:hover {
-    border-color: #2563eb;
+    border-color: #315f7d;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
 }
@@ -164,7 +164,7 @@ body {
 
 .question-meta::before {
     content: "→";
-    color: #2563eb;
+    color: #315f7d;
     font-weight: 500;
 }
 
@@ -259,12 +259,12 @@ body {
 
 /* Focus States for Accessibility */
 .question-card:focus-visible {
-    outline: 2px solid #2563eb;
+    outline: 2px solid #315f7d;
     outline-offset: 2px;
 }
 
 .back-btn:focus-visible {
-    outline: 2px solid #2563eb;
+    outline: 2px solid #315f7d;
     border-radius: 4px;
     padding: 4px 8px;
 }  /* ===== BANNER ===== */

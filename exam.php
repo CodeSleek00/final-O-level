@@ -48,13 +48,13 @@ $total = count($questions);
 
 <title>Mock Test</title>
 <link rel="icon" type="image/png" href="image/olevel.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
     :root {
         --white-bg: #ffffff;
-        --blue-primary: #2196f3;
-        --blue-light: #e3f2fd;
-        --accent: #ff9800;
+        --blue-primary: #315f7d;
+        --blue-light: #eaf0f2;
+        --accent: #E85D04;
         --text-primary: #333333;
         --text-secondary: #666666;
         --border-color: #e0e0e0;
@@ -69,8 +69,8 @@ $total = count($questions);
     }
     
     body {
-        font-family: 'Poppins', sans-serif;
-        background-color: #f9f9f9;
+        font-family: 'Manrope', sans-serif;
+        background-color: #f5f7f6;
         color: var(--text-primary);
         line-height: 1.6;
     }
@@ -300,7 +300,7 @@ $total = count($questions);
         padding: 0.8rem 1.8rem;
         border: none;
         border-radius: 8px;
-        font-family: 'Poppins', sans-serif;
+        font-family: 'Manrope', sans-serif;
         font-weight: 500;
         font-size: 1rem;
         cursor: pointer;

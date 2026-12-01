@@ -37,7 +37,7 @@ $subjects = $conn->query("SELECT DISTINCT subject FROM practical_questions ORDER
 
 <title>Subjects</title>
 <link rel="icon" type="image/png" href="../image/olevel.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
@@ -46,7 +46,7 @@ $subjects = $conn->query("SELECT DISTINCT subject FROM practical_questions ORDER
 }
 
 body{
-    font-family:'Poppins',sans-serif;
+    font-family:'Manrope',sans-serif;
     background:#f8fafc;
     
     margin:0;
@@ -88,7 +88,7 @@ h2{
 /* DESKTOP HOVER */
 @media (hover:hover){
     .subject-card:hover{
-        border-color:#2563eb;
+        border-color:#315f7d;
         box-shadow:0 8px 20px rgba(37,99,235,0.12);
         transform:translateY(-4px);
     }
@@ -118,8 +118,8 @@ h2{
     font-size:14px;
     border-radius:8px;
     text-decoration:none;
-    border:1px solid #2563eb;
-    color:#2563eb;
+    border:1px solid #315f7d;
+    color:#315f7d;
     transition:0.2s;
     text-align: center;
     font-weight: 500;
@@ -131,7 +131,7 @@ h2{
 /* DESKTOP HOVER */
 @media (hover:hover){
     .btn:hover{
-        background:#2563eb;
+        background:#315f7d;
         color:white;
     }
 }
@@ -185,7 +185,7 @@ h2{
     }
 
     .btn:active {
-        background: #2563eb;
+        background: #315f7d;
         color: white;
         transform: scale(0.98);
     }
@@ -233,14 +233,14 @@ h2{
 
 /* Better focus styles for accessibility */
 .btn:focus-visible {
-    outline: 2px solid #2563eb;
+    outline: 2px solid #315f7d;
     outline-offset: 2px;
-    background: #2563eb;
+    background: #315f7d;
     color: white;
 }
 
 .subject-card:focus-within {
-    border-color: #2563eb;
+    border-color: #315f7d;
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
    /* ===== BANNER ===== */

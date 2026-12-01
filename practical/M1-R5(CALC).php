@@ -49,7 +49,7 @@ while($row = $q->fetch_assoc()){
 
 <style>
 body{
-    font-family:'Poppins', Arial;
+    font-family:'Manrope', Arial;
     background:#f4f6f9;
    
 }

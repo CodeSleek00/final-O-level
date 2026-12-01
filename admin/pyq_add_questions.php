@@ -130,7 +130,7 @@ include "admin_header.php";
         if($q && $q->num_rows > 0){
             while($row=$q->fetch_assoc()){
         ?>
-            <div style="background: #f9fafb; padding: 20px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #2563eb;">
+            <div style="background: #f9fafb; padding: 20px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #315f7d;">
                 <p style="font-weight: 600; color: #1f2937; margin-bottom: 10px;">
                     Q<?= $i ?>. <?= htmlspecialchars($row['question']) ?>
                 </p>
@@ -149,7 +149,7 @@ include "admin_header.php";
                     </div>
                 </div>
                 <?php if(!empty($row['explanation'])): ?>
-                    <p style="margin-top: 10px; padding: 10px; background: #eff6ff; border-radius: 6px; color: #1e40af;">
+                    <p style="margin-top: 10px; padding: 10px; background: #eff6ff; border-radius: 6px; color: #1d415a;">
                         <strong>Explanation:</strong> <?= htmlspecialchars($row['explanation']) ?>
                     </p>
                 <?php endif; ?>

@@ -6,11 +6,11 @@
 <title>Previous Year Questions | O Level</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 body{
-    font-family:Poppins;
+    font-family:Manrope;
     background:#f5f9ff;
     margin:0;
 }
