@@ -3,13 +3,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- PRIMARY SEO TITLE -->
-    <title>O Level Preparation 2025 | O Level MCQ, Practical, CCC | Faiz Computer Institute</title>
+    <title>O Level Preparation 2025 | O Level MCQ, CCC | Faiz Computer Institute</title>
 
     <!-- META DESCRIPTION -->
-    <meta name="description" content="Best O Level preparation platform for NIELIT O Level examination. Practice O Level MCQs, chapter-wise questions, mock tests, practical portals (M1-R5, M2-R5, M3-R5, M4-R5), CCC & CCC+ preparation by Faiz Computer Institute.">
+    <meta name="description" content="Best O Level preparation platform for NIELIT O Level examination. Practice O Level MCQs, chapter-wise questions, mock tests, CCC & CCC+ preparation by Faiz Computer Institute.">
 
     <!-- KEYWORDS (still useful for Indian SEO) -->
-    <meta name="keywords" content="O Level, O Level Preparation, O Level Exam, NIELIT O Level, O Level MCQ, O Level Mock Test, O Level Practical, M1-R5, M2-R5, M3-R5, M4-R5, CCC Exam, CCC Preparation, O Level Online Practice">
+    <meta name="keywords" content="O Level, O Level Preparation, O Level Exam, NIELIT O Level, O Level MCQ, O Level Mock Test, M1-R5, M2-R5, M3-R5, M4-R5, CCC Exam, CCC Preparation, O Level Online Practice">
 
     <meta name="author" content="Faiz Computer Institute">
     <meta name="robots" content="index, follow">
@@ -18,8 +18,8 @@
     <link rel="canonical" href="https://www.faizcomputerinstitute.com/">
 
     <!-- OPEN GRAPH (Facebook / WhatsApp) -->
-    <meta property="og:title" content="O Level Preparation | MCQ, Practical & Mock Tests">
-    <meta property="og:description" content="Prepare for NIELIT O Level exam with MCQs, mock tests & practical portals. Trusted by thousands of students.">
+    <meta property="og:title" content="O Level Preparation | MCQ & Mock Tests">
+    <meta property="og:description" content="Prepare for NIELIT O Level exam with MCQs and mock tests. Trusted by thousands of students.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.faizcomputerinstitute.com/">
     <meta property="og:image" content="https://www.faizcomputerinstitute.com/assets/og-image.jpg">
@@ -27,7 +27,7 @@
     <!-- TWITTER -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="O Level Preparation 2025 | Faiz Computer Institute">
-    <meta name="twitter:description" content="Best platform for O Level MCQ, mock test & practical preparation.">
+    <meta name="twitter:description" content="Best platform for O Level MCQ and mock test preparation.">
 
     <!-- FAVICON -->
     <link rel="icon" type="image/png" href="image/olevel.png">
@@ -168,80 +168,11 @@
         </div>
     </section>
     
-    <section class="services-main">
-        <div class="services-title-container">
-            <div class="services-icon">
-                <i class="fas fa-graduation-cap"></i>
-            </div>
-            <h2>Our Practical Portal</h2>
-            <p class="intro">
-                We deliver premium solutions crafted for your specific requirements, guaranteeing exceptional outcomes. Benefit from dependable assistance, streamlined workflows, and customized care to accomplish your objectives effortlessly.
-            </p>
-        </div>
-
-        <div class="services-grid">
-            
-            <div class="service-card">
-                <div class="service-icon-container">
-                    <img width="40" height="40" src="https://img.icons8.com/clouds/100/ok.png" alt="ok"/>
-                </div>
-                <h3>M1-R5 PRACTICAL PORTAL</h3>
-                <p>Comprehensive training in Libreoffice Writer,Calc,Impress and more to maximize your productivity with Microsoft's powerful suite.</p>
-                <a href="practical/M1-R5.html" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon-container">
-                    <img width="40" height="40" src="https://img.icons8.com/clouds/100/test-passed.png" alt="test-passed"/>
-                </div>
-               <h3>M2-R5(WEB DESIGNING) PRACTICAL PORTAL</h3>
-                <p>Comprehensive training in Web Designing and Publishing and more to maximize your productivity with Microsoft's powerful suite.</p>
-                <a href="practical/M2-R5(HTML).php" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon-container">
-                    <img width="40" height="40" src="https://img.icons8.com/clouds/100/imac-idea.png" alt="imac-idea"/>
-                </div>
-                <h3>M2-R5(CSS) PRACTICAL PORTAL</h3>
-                <p>Comprehensive training in Web Designing and Publishing and more to maximize your productivity with Microsoft's powerful suite.</p>
-                <a href="practical/M2-R5(CSS).php" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon-container">
-                    <img width="40" height="40" src="https://img.icons8.com/clouds/100/repository.png" alt="repository"/>
-                </div>
-               <h3>M2-R5(JavaScript) PRACTICAL PORTAL</h3>
-                <p>Comprehensive training in Web Designing and Publishing and more to maximize your productivity with Microsoft's powerful suite.</p>
-                <a href="practical/M2-R5(JS).php" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon-container">
-                    <img width="40" height="40" src="https://img.icons8.com/clouds/100/macbook-idea.png" alt="macbook-idea"/>
-                </div>
-                <h3>M3-R5(PYTHON) PRACTICAL PORTAL</h3>
-                <p>Comprehensive training in Python and more to maximize your productivity with Microsoft's powerful suite.</p>
-                <a href="practical/M3-R5(pythob).php" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
-            </div>
-            <div class="service-card">
-                <div class="service-icon-container">
-                    <img width="40" height="40" src="https://img.icons8.com/clouds/100/workstation.png" alt="workstation"/>
-                </div>
-                <h3>M4-R5(IOT) PRACTICAL PORTAL</h3>
-                <p>Comprehensive training in Web Designing and Publishing and more to maximize your productivity with Microsoft's powerful suite.</p>
-                <a href="practical/M4-R5(IOT).php" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
-            </div>
-
-        </div>
-    </section>
-    
     <section class="review-section">
         <div class="review-section-container">
             <div class="review-section-title">
                 <h2>What Our Students Say</h2>
-                <p>Read honest reviews from students who have taken our MCQ tests and practical series</p>
+                <p>Read honest reviews from students who have taken our MCQ tests</p>
             </div>
 
             <div class="review-section-stats">
@@ -252,10 +183,6 @@
                 <div class="review-section-stat">
                     <div class="review-section-stat-number" data-count="1250">0</div>
                     <div class="review-section-stat-label">MCQ Tests Taken</div>
-                </div>
-                <div class="review-section-stat">
-                    <div class="review-section-stat-number" data-count="580">0</div>
-                    <div class="review-section-stat-label">Practical Exercises</div>
                 </div>
                 <div class="review-section-stat">
                     <div class="review-section-stat-number" data-count="98">0</div>
@@ -285,31 +212,11 @@
                     </div>
                 </div>
 
-                <!-- Card 2 -->
-                <div class="review-section-card">
-                    <div class="review-section-header">
-                        
-                        <div class="review-section-info">
-                            <h4>Muskan Singh</h4>
-                            
-                        </div>
-                    </div>
-                    <div class="review-section-stars">
-                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
-                    </div>
-                    <div class="review-section-content">
-                        The practical series was exactly what I needed! The hands-on exercises helped me apply theoretical knowledge.
-                    </div>
-                    <div class="review-section-meta">
-                        <span class="review-section-type practical">Practical Series</span>
-                        <span>1 month ago</span>
-                    </div>
-                </div>
             </div>
 
             <div class="review-section-highlight">
                 <div class="review-section-highlight-content">
-                    "This platform transformed how I prepare for exams. The combination of MCQ tests and practical exercises gave me both conceptual clarity and hands-on skills."
+                    "This platform transformed how I prepare for exams. The MCQ tests and detailed explanations gave me conceptual clarity and confidence."
                 </div>
                 <div class="review-section-highlight-author">
                    

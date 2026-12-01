@@ -177,7 +177,6 @@ $sets = $conn->query("SELECT COUNT(*) total FROM test_sets")->fetch_assoc()['tot
 $mcqs = $conn->query("SELECT COUNT(*) total FROM questions")->fetch_assoc()['total'];
 $chapters = $conn->query("SELECT COUNT(*) total FROM chapters")->fetch_assoc()['total'];
 $chapter_q = $conn->query("SELECT COUNT(*) total FROM chapter_questions")->fetch_assoc()['total'];
-$practicals = $conn->query("SELECT COUNT(*) total FROM practical_questions")->fetch_assoc()['total'];
 $shortcut_cat = $conn->query("SELECT COUNT(*) total FROM categories")->fetch_assoc()['total'];
 $shortcuts = $conn->query("SELECT COUNT(*) total FROM shortcuts")->fetch_assoc()['total'];
 $pyq_papers = $conn->query("SELECT COUNT(*) total FROM pyq_papers")->fetch_assoc()['total'];
@@ -212,10 +211,6 @@ include "admin_header.php";
         <div class="dashboard-card">
             <h3>Chapter Questions</h3>
             <p class="number"><?= $chapter_q ?></p>
-        </div>
-        <div class="dashboard-card">
-            <h3>Practical Questions</h3>
-            <p class="number"><?= $practicals ?></p>
         </div>
         <div class="dashboard-card">
             <h3>Shortcut Categories</h3>
@@ -277,14 +272,6 @@ include "admin_header.php";
             <div class="action-btn-content">
                 <h3>Add Chapter Question</h3>
                 <p>Add question to a chapter</p>
-            </div>
-        </a>
-
-        <a href="add_practical_question.php" class="action-btn">
-            <div class="action-btn-icon">🧪</div>
-            <div class="action-btn-content">
-                <h3>Add Practical Question</h3>
-                <p>Add practical/coding question</p>
             </div>
         </a>
 

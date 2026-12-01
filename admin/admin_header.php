@@ -23,7 +23,6 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
                 <a href="add_subject.php">📚 Subjects</a>
                 <a href="add_question.php">❓ Questions</a>
                 <a href="add_chapter.php">📖 Chapters</a>
-                <a href="add_practical_question.php">🧪 Practical</a>
                 <a href="add_shortcut.php">⌨️ Shortcuts</a>
                 <a href="logout.php" style="background: rgba(239, 68, 68, 0.2);">🚪 Logout</a>
             </nav>
