@@ -111,14 +111,13 @@ $subject_id = 2; // M2-R5 Web Designing & Publishing
     <div class="cards-grid">
         <?php
         $tests = $conn->query("
-            SELECT ts.id AS set_id, ts.set_name, COUNT(q.id) AS total_questions
-            FROM test_sets ts
-            INNER JOIN questions q
-                ON q.set_id = ts.id
-                AND q.subject_id = ts.subject_id
-            WHERE ts.subject_id = $subject_id
-            GROUP BY ts.id, ts.set_name
-            ORDER BY ts.id ASC
+            SELECT q.set_id, COALESCE(NULLIF(ts.set_name, ''), CONCAT('Mock Test ', q.set_id)) AS set_name,
+                   COUNT(q.id) AS total_questions
+            FROM questions q
+            LEFT JOIN test_sets ts ON ts.id = q.set_id
+            WHERE q.subject_id = $subject_id
+            GROUP BY q.set_id, ts.set_name
+            ORDER BY q.set_id ASC
         ");
 
         if ($tests && $tests->num_rows > 0) {
