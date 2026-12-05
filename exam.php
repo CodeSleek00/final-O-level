@@ -480,7 +480,7 @@ if(isset($sid)) {
             <h3>Questions</h3>
             <div class="bubble-container">
                 <?php foreach($questions as $index => $qrow){ ?>
-                    <div class="bubble" id="bubble-<?= $index ?>" onclick="showQuestion(<?= $index ?>)">
+                    <div class="bubble <?= $index === 0 ? 'current' : '' ?>" id="bubble-<?= $index ?>" onclick="showQuestion(<?= $index ?>)">
                         <?= $index+1 ?>
                     </div>
                 <?php } ?>
@@ -507,7 +507,7 @@ if(isset($sid)) {
         <div class="right-panel">
             <form id="mockForm" action="result.php" method="post">
                 <?php foreach($questions as $index => $qrow){ ?>
-                    <div class="question" id="question-<?= $index ?>">
+                    <div class="question <?= $index === 0 ? 'active' : '' ?>" id="question-<?= $index ?>">
                         <div class="question-header">
                             <div class="question-text">
                                 <?= $qrow['question'] ?>
