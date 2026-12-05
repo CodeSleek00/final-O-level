@@ -510,7 +510,7 @@ if(isset($sid)) {
                     <div class="question <?= $index === 0 ? 'active' : '' ?>" id="question-<?= $index ?>">
                         <div class="question-header">
                             <div class="question-text">
-                                <?= $qrow['question'] ?>
+                                <?= htmlspecialchars($qrow['question'], ENT_QUOTES, 'UTF-8') ?>
                             </div>
                             <div class="question-number"><?= $index+1 ?></div>
                         </div>
@@ -519,25 +519,25 @@ if(isset($sid)) {
                             <label class="option" onclick="markAttempted(<?= $index ?>)">
                                 <input type="radio" name="ans[<?= $qrow['id'] ?>]" value="A">
                                 <span class="option-label">A</span>
-                                <span><?= $qrow['option_a'] ?></span>
+                                <span><?= htmlspecialchars($qrow['option_a'], ENT_QUOTES, 'UTF-8') ?></span>
                             </label>
                             
                             <label class="option" onclick="markAttempted(<?= $index ?>)">
                                 <input type="radio" name="ans[<?= $qrow['id'] ?>]" value="B">
                                 <span class="option-label">B</span>
-                                <span><?= $qrow['option_b'] ?></span>
+                                <span><?= htmlspecialchars($qrow['option_b'], ENT_QUOTES, 'UTF-8') ?></span>
                             </label>
                             
                             <label class="option" onclick="markAttempted(<?= $index ?>)">
                                 <input type="radio" name="ans[<?= $qrow['id'] ?>]" value="C">
                                 <span class="option-label">C</span>
-                                <span><?= $qrow['option_c'] ?></span>
+                                <span><?= htmlspecialchars($qrow['option_c'], ENT_QUOTES, 'UTF-8') ?></span>
                             </label>
                             
                             <label class="option" onclick="markAttempted(<?= $index ?>)">
                                 <input type="radio" name="ans[<?= $qrow['id'] ?>]" value="D">
                                 <span class="option-label">D</span>
-                                <span><?= $qrow['option_d'] ?></span>
+                                <span><?= htmlspecialchars($qrow['option_d'], ENT_QUOTES, 'UTF-8') ?></span>
                             </label>
                         </div>
                     </div>
