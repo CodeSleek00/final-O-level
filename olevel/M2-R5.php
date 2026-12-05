@@ -111,18 +111,21 @@ $subject_id = 2; // M2-R5 Web Designing & Publishing
     <div class="cards-grid">
         <?php
         $tests = $conn->query("
-            SELECT set_id, COUNT(*) AS total_questions
-            FROM questions
-            WHERE subject_id = $subject_id
-            GROUP BY set_id
-            ORDER BY set_id ASC
+            SELECT ts.id AS set_id, ts.set_name, COUNT(q.id) AS total_questions
+            FROM test_sets ts
+            INNER JOIN questions q
+                ON q.set_id = ts.id
+                AND q.subject_id = ts.subject_id
+            WHERE ts.subject_id = $subject_id
+            GROUP BY ts.id, ts.set_name
+            ORDER BY ts.id ASC
         ");
 
         if ($tests && $tests->num_rows > 0) {
             while ($row = $tests->fetch_assoc()) {
         ?>
             <div class="test-card">
-                <h3 style="font-weight:normal;">Mock Test <?= $row['set_id']; ?></h3>
+                <h3 style="font-weight:normal;"><?= htmlspecialchars($row['set_name']); ?></h3>
 
                 <p>
                     Total Questions:
